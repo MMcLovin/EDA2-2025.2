@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "custom shit",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "externalConsole": false, // Mude para true para um console externo
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/mingw64/bin/gdb.exe", // Verifique se este caminho está correto
+            "preLaunchTask": "build",
+            "setupCommands": [
+                {
+                    "description": "Ativar auto-formatacao para gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": false
+                },
+                {
+                    "description": "Definir Disassembly Flavor para Intel",
+                    "text": "-gdb-set disassembly-flavor intel",
+                    "ignoreFailures": false
+                }
+            ],
+            // A chave mais importante para entrada/saída (stdin/stdout) é `console`:
+            "console": "integratedTerminal", // Use integratedTerminal (dentro do VS Code)
+            // OU use "console": "externalTerminal" para abrir uma janela de console separada.
+            // Se você usar o Code Runner, use `externalConsole`: true
+            // E configure o Code Runner (próxima seção)
+        }
+    ]
+}
