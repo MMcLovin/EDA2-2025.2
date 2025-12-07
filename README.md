@@ -23,9 +23,9 @@
 - [] Aula 13 - Árvore de Fenwick.
 - [] Aula 14 - Árvore de Segmentos: Parte I.
 - [] Aula 15 - Árvore de Segmentos: Parte II.
-- [x] Aula 16 - Definição de grafos.
-- [x] Aula 17 - DFS.
-- [x] Aula 18 - BFS.
+- [] Aula 16 - Definição de grafos.
+- [] Aula 17 - DFS.
+- [] Aula 18 - BFS.
 - [] Aula 19 - Componentes Conectados.
 - [] Aula 20 - Union-Find Disjoint Sets.
 - [] Aula 21 - Ordenação Topológica.
